@@ -1,0 +1,15 @@
+Welcome to the Javascript-ES6-Note wiki!
+## JavaScript ES6:
+***
+ECMAScript 2015 or ES2015 is a significant update to the JavaScript programming language. It is the first major update to the language since ES5 which was standardized in 2009. Therefore, ES2015 is often called ES6.
+
+## JavaScript let:
+***
+JavaScript let is used to declare variables. Previously, variables were declared using the var keyword.
+Here's the overview of the differences between let and var.
+
+let	var
+let is block-scoped.	var is function scoped.
+let does not allow to redeclare variables.	var allows to redeclare variables.
+Hoisting does not occur in let.	Hoisting occurs in var.
+
